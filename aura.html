@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AURA | Case Study — Nikos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="cursor"></div>
+    <nav class="navbar">
+      <div class="nav-content">
+        <a href="index.html" class="logo">Nikos<span>.</span></a>
+        <div class="nav-links">
+          <a href="index.html#work" class="btn-secondary" data-i18n="back_to_projects">← Wróć do Projektów</a>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <section class="case-study-hero">
+        <h1>AURA <br/><span class="gradient-text">Case Study</span></h1>
+        <p>System zarządzania życiem oparty na AI, śledzący 12 wymiarów — finanse, kondycja, biznes, edukacja, wiara i więcej. Naturalny język jako input, analityka Chart.js i progresywny mentor AI.</p>
+        <div class="browser-mockup">
+          <div class="browser-chrome">
+            <div class="browser-dots"><span></span><span></span><span></span></div>
+            <div class="browser-address">aura-app.io</div>
+          </div>
+          <img src="/jestem_aura.png" alt="AURA — System Zarządzania Życiem" />
+        </div>
+      </section>
+
+      <section class="container">
+        <div class="project-meta">
+          <div class="meta-item">
+            <h4 data-i18n="meta_role">Rola</h4>
+            <p>Product Developer &amp; Designer</p>
+          </div>
+          <div class="meta-item">
+            <h4 data-i18n="meta_tech">Technologie</h4>
+            <p>Vanilla JavaScript, Chart.js, LocalStorage, CSS3</p>
+          </div>
+          <div class="meta-item">
+            <h4 data-i18n="meta_result">Rezultat</h4>
+            <p>Działający osobisty OS do zarządzania życiem</p>
+          </div>
+        </div>
+
+        <div class="project-content">
+          <h2 data-i18n="case_challenge">Wyzwanie</h2>
+          <p>
+            Główny problem: większość aplikacji produktywności dobrze śledzi jedną rzecz — finanse, siłownię albo nawyki — ale życie nie działa w silosach. Celem był jeden system dający realny obraz sytuacji we wszystkich ważnych obszarach, bez przytłaczania inputami ani złożonym UI.
+          </p>
+          <p>
+            Ograniczenie techniczne: brak backendu, serwera, konta. Miał działać całkowicie w przeglądarce z lokalną pamięcią — zero bariery wejścia, zero kosztów utrzymania.
+          </p>
+
+          <h2 style="margin-top: 4rem;" data-i18n="case_solution">Rozwiązanie</h2>
+          <p>
+            AURA śledzi 12 wymiarów życia: przegląd dashboardu, finanse, zarządzanie czasem, kondycja, dieta i odżywianie, edukacja, biznes i side projekty, wiara, konserwacja auta, dom, książki i długoterminowe marzenia. Każdy wymiar ma dedykowany widok z odpowiednimi polami danych i wizualizacjami.
+          </p>
+          <p>
+            Flow onboardingowy przedstawia mentora AI "Aura" — pływający interfejs czatu, gdzie użytkownicy mogą wprowadzać dane naturalnym językiem: <em>"wydałem 200 na zakupy"</em>, <em>"zrobiłem 40 pompek"</em>, <em>"skończyłem rozdział 3"</em>. Input jest parsowany do strukturalnych wpisów przez lekki wrapper LocalStorage napisany od zera.
+          </p>
+          <p>
+            Chart.js zasila warstwę analityczną — raporty finansowe, wykresy kondycji, statystyki odżywiania. System profilu progresywnie przesuwa użytkowników od "Chaos" → "Nauka" → "Stabilność" → "Rozkwit" na podstawie wzorców danych. Feedback audio wzmacnia pozytywne działania.
+          </p>
+          <p>
+            Glassmorphism UI z estetyką świecącej sfery. Nawigacja boczna na desktopie, dolny pasek zakładek na mobile. Zbudowany w czystym JS — bez React, bez zależności poza Chart.js.
+          </p>
+        </div>
+      </section>
+
+      <section class="container">
+        <div class="browser-mockup">
+          <div class="browser-chrome">
+            <div class="browser-dots"><span></span><span></span><span></span></div>
+            <div class="browser-address">aura-app.io — Dashboard</div>
+          </div>
+          <img src="/aura-dashboard.png" alt="AURA — Dashboard" />
+        </div>
+      </section>
+
+      <section class="container">
+        <div class="browser-mockup">
+          <div class="browser-chrome">
+            <div class="browser-dots"><span></span><span></span><span></span></div>
+            <div class="browser-address">aura-app.io — Prywatny Bankier</div>
+          </div>
+          <img src="/aura-bankier.png" alt="AURA — Moduł Finansów" />
+        </div>
+      </section>
+
+      <section class="container" style="padding-bottom: 10rem;">
+        <div class="browser-mockup">
+          <div class="browser-chrome">
+            <div class="browser-dots"><span></span><span></span><span></span></div>
+            <div class="browser-address">aura-app.io — Klinika Żywienia</div>
+          </div>
+          <img src="/aura-dieta.png" alt="AURA — Moduł Odżywiania" />
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-content">
+        <div class="footer-logo">Nikos<span>.</span></div>
+        <div class="footer-links">
+          <a href="#">Github</a>
+          <a href="#">LinkedIn</a>
+        </div>
+        <p class="copyright">© 2026 Nikos. Wszelkie prawa zastrzeżone.</p>
+      </div>
+    </footer>
+
+    <script type="module" src="/main.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>lucide.createIcons();</script>
+  </body>
+</html>

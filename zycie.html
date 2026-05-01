@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ŻYCIE | Case Study — Nikos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="cursor"></div>
+    <nav class="navbar">
+      <div class="nav-content">
+        <a href="index.html" class="logo">Nikos<span>.</span></a>
+        <div class="nav-links">
+          <a href="index.html#work" class="btn-secondary" data-i18n="back_to_projects">← Back to Projects</a>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <section class="case-study-hero">
+        <h1>ŻYCIE <br/><span class="gradient-text">Case Study</span></h1>
+        <p>Personal Operating System — a full-featured React SPA replacing six separate productivity apps with one unified dashboard. Habits, finances, tasks, shopping, workouts, and diet. All in one place.</p>
+        <div class="browser-mockup">
+          <div class="browser-chrome">
+            <div class="browser-dots"><span></span><span></span><span></span></div>
+            <div class="browser-address">życie.app — Home</div>
+          </div>
+          <img src="/zycie.png" alt="ŻYCIE — Personal OS Dashboard" />
+        </div>
+      </section>
+
+      <section class="container">
+        <div class="project-meta">
+          <div class="meta-item">
+            <h4 data-i18n="meta_role">Role</h4>
+            <p>Full-Stack Developer &amp; Product Designer</p>
+          </div>
+          <div class="meta-item">
+            <h4 data-i18n="meta_tech">Technologies</h4>
+            <p>React, Vite, Supabase, PWA</p>
+          </div>
+          <div class="meta-item">
+            <h4 data-i18n="meta_result">Result</h4>
+            <p>Personal OS replacing 6 separate apps</p>
+          </div>
+        </div>
+
+        <div class="project-content">
+          <h2 data-i18n="case_challenge">The Challenge</h2>
+          <p>
+            Six apps open simultaneously — Notion for tasks, a habit tracker, a finance spreadsheet, a notes app, a shopping list, and a workout log. Context-switching between them costs more than the individual tools save. The real problem: none of them talk to each other.
+          </p>
+          <p>
+            The challenge was to design a single, cohesive system where a streak on your habits, a transaction in your finances, and a deadline in your tasks all live in the same data layer — and can inform each other in real time.
+          </p>
+
+          <h2 style="margin-top: 4rem;" data-i18n="case_solution">The Solution</h2>
+          <p>
+            ŻYCIE is a React SPA with eight fully integrated modules: <strong>Home</strong> (live dashboard), <strong>Nawyki</strong> (habit tracking with streak streaks and fire scoring), <strong>Finanse</strong> (transactions, income vs. expense, debt tracking), <strong>Zdarzenia</strong> (calendar events), <strong>Zakupy</strong> (smart shopping list with categories and estimated cost), <strong>Zadania</strong> (deadlines with priority — Pilne / W Toku / Gotowe), <strong>Trening</strong>, and <strong>Dieta</strong>.
+          </p>
+          <p>
+            The Home screen aggregates everything — current streak, account balance, today's tasks, zero-buy days, weekly workout count, daily water intake. A voice assistant (<code>🎙</code>) lets you add transactions or habits via speech. The design system: pure black (<code>#0a0a0a</code>), yellow accent (<code>#f5c518</code>), monospace typography throughout. Zero visual clutter.
+          </p>
+          <p>
+            Supabase handles auth and persistence — all data syncs in real time across devices. Built as a PWA so it installs directly on mobile home screens. One app. Zero subscriptions.
+          </p>
+        </div>
+      </section>
+
+      <section class="container">
+        <div class="browser-mockup">
+          <div class="browser-chrome">
+            <div class="browser-dots"><span></span><span></span><span></span></div>
+            <div class="browser-address">życie.app — Nawyki</div>
+          </div>
+          <img src="/zycie-nawyki.png" alt="ŻYCIE — Habit Tracker" />
+        </div>
+      </section>
+
+      <section class="container" style="padding-bottom: 10rem;">
+        <div class="browser-mockup">
+          <div class="browser-chrome">
+            <div class="browser-dots"><span></span><span></span><span></span></div>
+            <div class="browser-address">życie.app — Finanse</div>
+          </div>
+          <img src="/zycie-finanse.png" alt="ŻYCIE — Finance Tracker" />
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-content">
+        <div class="footer-logo">Nikos<span>.</span></div>
+        <div class="footer-links">
+          <a href="#">Github</a>
+          <a href="#">LinkedIn</a>
+        </div>
+        <p class="copyright">© 2026 Nikos. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script type="module" src="/main.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>lucide.createIcons();</script>
+  </body>
+</html>

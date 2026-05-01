@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DetailPro | Case Study — Nikos</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="cursor"></div>
+    <nav class="navbar">
+      <div class="nav-content">
+        <a href="index.html" class="logo">Nikos<span>.</span></a>
+        <div class="nav-links">
+          <a href="index.html#work" class="btn-secondary" data-i18n="back_to_projects">← Wróć do Projektów</a>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <section class="case-study-hero">
+        <h1>DetailPro <br/><span class="gradient-text">Case Study</span></h1>
+        <p>Pełen ekosystem cyfrowy dla mobilnej firmy detailingowej — strona marketingowa, kalkulator wyceny, 20+ artykułów SEO na blogu i panel admina React do zarządzania klientami i zleceniami.</p>
+        <div class="browser-mockup">
+          <div class="browser-chrome">
+            <div class="browser-dots"><span></span><span></span><span></span></div>
+            <div class="browser-address">wwwdeto.pl</div>
+          </div>
+          <img src="/wwwdeto.png" alt="DetailPro — strona główna" />
+        </div>
+      </section>
+
+      <section class="container">
+        <div class="project-meta">
+          <div class="meta-item">
+            <h4 data-i18n="meta_role">Rola</h4>
+            <p>Full-Stack Developer</p>
+          </div>
+          <div class="meta-item">
+            <h4 data-i18n="meta_tech">Technologie</h4>
+            <p>HTML, CSS, JS, React, Vite, Supabase, PHP</p>
+          </div>
+          <div class="meta-item">
+            <h4 data-i18n="meta_result">Rezultat</h4>
+            <p>Kompletna platforma biznesowa, live na produkcji</p>
+          </div>
+        </div>
+
+        <div class="project-content">
+          <h2 data-i18n="case_challenge">Wyzwanie</h2>
+          <p>
+            DetailPro — mobilna firma detailingowa, którą współprowadzę — potrzebowała kompletnej obecności cyfrowej zbudowanej od zera. Nie tylko landing page: pełen ekosystem obejmujący stronę marketingową, narzędzie do wyceny online, blog z treściami i wewnętrzny panel admina do codziennego prowadzenia biznesu.
+          </p>
+          <p>
+            Wyzwanie: zbudować to wszystko bez ciężkiego CMS-a — szybko ładujące, gotowe na SEO, wizualnie premium i dające się utrzymać przez osoby nieznające kodu. No i faktycznie to dostarczyć, bo sam też prowadzę ten biznes.
+          </p>
+
+          <h2 style="margin-top: 4rem;" data-i18n="case_solution">Rozwiązanie</h2>
+          <p>
+            Strona marketingowa to wielostronicowy serwis vanilla HTML/CSS/JS z własnym dark design systemem budowanym od zera. Hero zawiera obracające się logo 3D przez <code>&lt;model-viewer&gt;</code> — prawdziwy plik GLB, nie obrazek. Każda strona (usługi, portfolio, o nas, kontakt) stosuje ściśle 100vh grid bez scrolla, z wyjątkiem celowych miejsc.
+          </p>
+          <p>
+            Kalkulator wyceny (<code>wycena.html</code>) wysyła zgłoszenia formularza bezpośrednio do tabeli Supabase przez REST API — bez serwera backendowego. Leady trafiają do bazy danych w czasie rzeczywistym.
+          </p>
+          <p>
+            Blog pokrywa 20+ tematów pielęgnacji samochodów — czyszczenie alkantary, PPF, powłoki ceramiczne, detailing silnika — w pełni ustrukturyzowany pod SEO z meta tagami i semantycznym HTML. Pisany z myślą o ruchu organicznym.
+          </p>
+          <p>
+            Panel admina to osobna SPA React/Vite zbudowana pod <code>/panel</code>, obsługująca zarządzanie klientami, śledzenie zleceń i metryki biznesowe. Wdrożona obok głównej strony z routingiem catch-all w stylu Netlify.
+          </p>
+        </div>
+      </section>
+
+      <section class="container">
+        <div class="browser-mockup">
+          <div class="browser-chrome">
+            <div class="browser-dots"><span></span><span></span><span></span></div>
+            <div class="browser-address">wwwdeto.pl/realizacje</div>
+          </div>
+          <img src="/wwwdeto-realizacje.png" alt="DetailPro — Realizacje" />
+        </div>
+      </section>
+
+      <section class="container">
+        <div class="browser-mockup">
+          <div class="browser-chrome">
+            <div class="browser-dots"><span></span><span></span><span></span></div>
+            <div class="browser-address">wwwdeto.pl — Flow wyceny</div>
+          </div>
+          <img src="/detailing_flow.png" alt="DetailPro — Flow wyceny" />
+        </div>
+      </section>
+
+      <!-- Admin panel features — horizontal scroll (same as index work section) -->
+      <section class="work work-gallery">
+        <div class="container section-header">
+          <h2>Panel Admina <span class="gradient-text">— Funkcje</span></h2>
+          <p>Kompletne narzędzie do zarządzania firmą detailingową — wszystko w jednym miejscu.</p>
+        </div>
+        <div class="work-container">
+          <div class="work-grid">
+
+            <div class="work-card">
+              <div class="card-image">
+                <img src="/wwwdeto-panel.png" alt="Dashboard" />
+              </div>
+              <div class="card-content">
+                <h3>Dashboard</h3>
+                <p>Przegląd firmy w czasie rzeczywistym</p>
+              </div>
+            </div>
+
+            <div class="work-card">
+              <div class="card-image">
+                <img src="/detailpro-klienci.png" alt="Klienci" />
+              </div>
+              <div class="card-content">
+                <h3>Klienci</h3>
+                <p>Zarządzanie bazą klientów</p>
+              </div>
+            </div>
+
+            <div class="work-card">
+              <div class="card-image">
+                <img src="/detailpro-wycena.png" alt="Wycena" />
+              </div>
+              <div class="card-content">
+                <h3>Wycena</h3>
+                <p>Kalkulator cen i oferty</p>
+              </div>
+            </div>
+
+            <div class="work-card">
+              <div class="card-image">
+                <img src="/detailpro-mag.png" alt="Magazyn" />
+              </div>
+              <div class="card-content">
+                <h3>Magazyn</h3>
+                <p>Stany preparatów i narzędzi</p>
+              </div>
+            </div>
+
+            <div class="work-card">
+              <div class="card-image">
+                <img src="/detailpro-bud.png" alt="Budżet" />
+              </div>
+              <div class="card-content">
+                <h3>Budżet</h3>
+                <p>Finanse i przepływy pieniężne</p>
+              </div>
+            </div>
+
+            <div class="work-card">
+              <div class="card-image">
+                <img src="/detailpro-vat.png" alt="VAT" />
+              </div>
+              <div class="card-content">
+                <h3>Faktury VAT</h3>
+                <p>Wystawianie i archiwum faktur</p>
+              </div>
+            </div>
+
+            <div class="work-card">
+              <div class="card-image">
+                <img src="/detailpro-sms.png" alt="SMS" />
+              </div>
+              <div class="card-content">
+                <h3>SMS</h3>
+                <p>Powiadomienia dla klientów</p>
+              </div>
+            </div>
+
+            <div class="work-card">
+              <div class="card-image">
+                <img src="/detailpro-auto.png" alt="Samochody" />
+              </div>
+              <div class="card-content">
+                <h3>Samochody</h3>
+                <p>Baza pojazdów i historia usług</p>
+              </div>
+            </div>
+
+            <div class="work-card">
+              <div class="card-image">
+                <img src="/detailpro-raporty.png" alt="Raporty" />
+              </div>
+              <div class="card-content">
+                <h3>Raporty</h3>
+                <p>Statystyki i wykresy wyników</p>
+              </div>
+            </div>
+
+            <div class="work-card">
+              <div class="card-image">
+                <img src="/detailpro-blog.png" alt="Blog" />
+              </div>
+              <div class="card-content">
+                <h3>Blog SEO</h3>
+                <p>20+ artykułów, ruch organiczny</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-content">
+        <div class="footer-logo">Nikos<span>.</span></div>
+        <div class="footer-links">
+          <a href="#">Github</a>
+          <a href="#">LinkedIn</a>
+        </div>
+        <p class="copyright">© 2026 Nikos. Wszelkie prawa zastrzeżone.</p>
+      </div>
+    </footer>
+
+    <script type="module" src="/main.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>lucide.createIcons();</script>
+  </body>
+</html>

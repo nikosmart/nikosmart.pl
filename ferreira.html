@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MayaLav | Case Study — Nikos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="cursor"></div>
+    <nav class="navbar">
+      <div class="nav-content">
+        <a href="index.html" class="logo">Nikos<span>.</span></a>
+        <div class="nav-links">
+          <a href="index.html#work" class="btn-secondary" data-i18n="back_to_projects">← Wróć do Projektów</a>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <section class="case-study-hero">
+        <h1>MayaLav <br/><span class="gradient-text">Case Study</span></h1>
+        <p>Premium landing page dla generalnego wykonawcy. Glassmorphism nawigacja, integracja modelu 3D WebGL, animowany marquee i animacje scroll-reveal — zbudowane bez żadnych frameworków.</p>
+        <div class="browser-mockup">
+          <div class="browser-chrome">
+            <div class="browser-dots"><span></span><span></span><span></span></div>
+            <div class="browser-address">mayalav.pl</div>
+          </div>
+          <img src="/ferreira.png" alt="MayaLav — strona główna" />
+        </div>
+      </section>
+
+      <section class="container">
+        <div class="project-meta">
+          <div class="meta-item">
+            <h4 data-i18n="meta_role">Rola</h4>
+            <p>Frontend Developer &amp; UI/UX Designer</p>
+          </div>
+          <div class="meta-item">
+            <h4 data-i18n="meta_tech">Technologie</h4>
+            <p>HTML5, CSS3, JavaScript, model-viewer (WebGL)</p>
+          </div>
+          <div class="meta-item">
+            <h4 data-i18n="meta_result">Rezultat</h4>
+            <p>Premiumowa identyfikacja marki dla firmy budowlanej</p>
+          </div>
+        </div>
+
+        <div class="project-content">
+          <h2 data-i18n="case_challenge">Wyzwanie</h2>
+          <p>
+            MayaLav — generalny wykonawca — potrzebował strony, która natychmiast komunikuje jakość i profesjonalizm. Branża budowlana słynie z przestarzałej, niedbałej obecności w sieci. Celem było wyraźne wyróżnienie się: marka wyglądająca tak samo premium jak realizowane przez nią prace.
+          </p>
+          <p>
+            Ograniczenie: bez CMS-a, bez ciężkiego frameworka, bez kosztów utrzymania. Strona musiała być szybka, samodzielna i wizualnie efektowna — z zerowymi zależnościami runtime poza jednym tagiem skryptu.
+          </p>
+
+          <h2 style="margin-top: 4rem;" data-i18n="case_solution">Rozwiązanie</h2>
+          <p>
+            Zaprojektowałem i zbudowałem całą stronę jako ręcznie pisany plik HTML/CSS/JS. Nawigacja używa glassmorphism — <code>backdrop-filter: blur()</code> — dla efektu matowego szkła, który pozostaje czytelny na każdym tle. Animowany ticker marquee przewija listę usług w sposób ciągły, komunikując zakres działalności bez zaśmiecania hero.
+          </p>
+          <p>
+            Hero integruje komponent WebGL <code>&lt;model-viewer&gt;</code> z interaktywnym modelem 3D — dające natychmiastowe wrażenie "to jest coś innego" już przy załadowaniu. Wszystkie sekcje treści używają rozłożonych w czasie animacji CSS scroll-reveal z dokładnie dobranymi krzywymi cubic-bezier.
+          </p>
+          <p>
+            System kolorów: wyraźny czerwony akcent (<code>#c0392b</code>) na tle ciepłych szarości kamiennych. Pewny siebie, premium i niepodobny do żadnej innej strony wykonawcy na rynku.
+          </p>
+        </div>
+      </section>
+
+      <section class="container">
+        <div class="browser-mockup">
+          <div class="browser-chrome">
+            <div class="browser-dots"><span></span><span></span><span></span></div>
+            <div class="browser-address">mayalav.pl/o-nas</div>
+          </div>
+          <img src="/mayalav-2.png" alt="MayaLav — O nas" />
+        </div>
+      </section>
+
+      <section class="container" style="padding-bottom: 10rem;">
+        <div class="browser-mockup">
+          <div class="browser-chrome">
+            <div class="browser-dots"><span></span><span></span><span></span></div>
+            <div class="browser-address">mayalav.pl/kontakt</div>
+          </div>
+          <img src="/mayalav-3.png" alt="MayaLav — Kontakt" />
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-content">
+        <div class="footer-logo">Nikos<span>.</span></div>
+        <div class="footer-links">
+          <a href="#">Github</a>
+          <a href="#">LinkedIn</a>
+        </div>
+        <p class="copyright">© 2026 Nikos. Wszelkie prawa zastrzeżone.</p>
+      </div>
+    </footer>
+
+    <script type="module" src="/main.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>lucide.createIcons();</script>
+  </body>
+</html>

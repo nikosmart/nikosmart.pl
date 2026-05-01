@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PHONEKOM | Case Study — Nikos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="cursor"></div>
+    <nav class="navbar">
+      <div class="nav-content">
+        <a href="index.html" class="logo">Nikos<span>.</span></a>
+        <div class="nav-links">
+          <a href="index.html#work" class="btn-secondary" data-i18n="back_to_projects">← Wróć do Projektów</a>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <section class="case-study-hero">
+        <h1>PHONEKOM <br/><span class="gradient-text">Case Study</span></h1>
+        <p>Platforma B2B skupu i sprzedaży iPhone'ów dla lubelskiego biznesu. Dwutorowe generowanie leadów, wewnętrzny CRM i integracja z backendem Supabase.</p>
+        <div class="browser-mockup">
+          <div class="browser-chrome">
+            <div class="browser-dots"><span></span><span></span><span></span></div>
+            <div class="browser-address">phonekom.pl</div>
+          </div>
+          <img src="/phonekom.png" alt="PHONEKOM — platforma skupu iPhone'ów" />
+        </div>
+      </section>
+
+      <section class="container">
+        <div class="project-meta">
+          <div class="meta-item">
+            <h4 data-i18n="meta_role">Rola</h4>
+            <p>Full-Stack Developer &amp; UI/UX Designer</p>
+          </div>
+          <div class="meta-item">
+            <h4 data-i18n="meta_tech">Technologie</h4>
+            <p>HTML5, CSS3, Vanilla JavaScript, Supabase</p>
+          </div>
+          <div class="meta-item">
+            <h4 data-i18n="meta_result">Rezultat</h4>
+            <p>Gotowa produkcyjnie platforma B2B do generowania leadów</p>
+          </div>
+        </div>
+
+        <div class="project-content">
+          <h2 data-i18n="case_challenge">Wyzwanie</h2>
+          <p>
+            Lubelski biznes skupu iPhone'ów potrzebował platformy cyfrowej do generowania leadów od dwóch różnych grup użytkowników: osób sprzedających swoje iPhone'y i osób kupujących odnowione. Te dwa przepływy miały zupełnie różne potrzeby UX, ale musiały współistnieć na jednym spójnym produkcie.
+          </p>
+          <p>
+            Dodatkowo klient potrzebował wewnętrznego dashboardu w stylu CRM do zarządzania przychodzącymi ofertami — przeglądania leadów, śledzenia statusów i obsługi strony biznesowej bez polegania na arkuszach kalkulacyjnych czy zewnętrznych narzędziach.
+          </p>
+
+          <h2 style="margin-top: 4rem;" data-i18n="case_solution">Rozwiązanie</h2>
+          <p>
+            Zbudowałem platformę w czystym vanilla JS z formularzem przełączanym między trybem kupna i sprzedaży — jeden interfejs, dwa przepływy, zero chaosu. Formularz zbiera ustrukturyzowane dane i wysyła je do backendu Supabase, z leadami trafiającymi do bazy w czasie rzeczywistym.
+          </p>
+          <p>
+            Towarzysząca strona CRM (<code>crm.html</code>) daje właścicielowi firmy live podgląd wszystkich przychodzących leadów — filtrowanych, sortowanych i gotowych do działania. Obok: akordeon FAQ redukujący pytania supportowe zanim zostaną zadane, oraz osobna strona oferty (<code>oferta.html</code>) ze szczegółami dostępnych urządzeń i cen.
+          </p>
+          <p>
+            Design: czysty i wzbudzający zaufanie — taki, który sprawia, że ktoś czuje się komfortowo oddając telefon za 3 500 zł.
+          </p>
+        </div>
+      </section>
+
+      <section class="container" style="padding-bottom: 10rem;">
+        <div class="browser-mockup">
+          <div class="browser-chrome">
+            <div class="browser-dots"><span></span><span></span><span></span></div>
+            <div class="browser-address">phonekom.pl/crm</div>
+          </div>
+          <img src="/phonekom-crm.png" alt="PHONEKOM — Dashboard CRM" />
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-content">
+        <div class="footer-logo">Nikos<span>.</span></div>
+        <div class="footer-links">
+          <a href="#">Github</a>
+          <a href="#">LinkedIn</a>
+        </div>
+        <p class="copyright">© 2026 Nikos. Wszelkie prawa zastrzeżone.</p>
+      </div>
+    </footer>
+
+    <script type="module" src="/main.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>lucide.createIcons();</script>
+  </body>
+</html>

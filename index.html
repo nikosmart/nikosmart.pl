@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Nikos — Full-stack developer. I build web products, business platforms, AI apps, and trading systems. C++ to cloud." />
+    <meta property="og:title" content="Nikos | Full-Stack Developer" />
+    <meta property="og:description" content="Engineering digital excellence — from pixel-perfect frontends to real-time trading systems and AI-powered applications." />
+    <title>Nikos | Full-Stack Developer</title>
+    <!-- Modern font: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="nav-content">
+        <a href="#" class="logo">Nikos<span>.</span></a>
+        <div class="nav-links" id="navLinks">
+          <a href="#about" data-i18n="nav_about">About</a>
+          <a href="#work" data-i18n="nav_work">Work</a>
+          <a href="#pricing" data-i18n="nav_pricing">Pricing</a>
+          <a href="#expertise" data-i18n="nav_expertise">Expertise</a>
+
+          <!-- Language Switcher -->
+          <div class="lang-switcher">
+            <button class="lang-btn active" data-lang="en">EN</button>
+            <span class="divider">|</span>
+            <button class="lang-btn" data-lang="pl">PL</button>
+          </div>
+
+          <a href="#contact" class="btn-primary" data-i18n="nav_contact">Contact</a>
+        </div>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+      <!-- Hero Section -->
+      <section class="hero" id="hero">
+        <div class="hero-content">
+          <div class="hero-badge" data-i18n="hero_badge">Available for new opportunities</div>
+          <h1 class="hero-title">
+            <span data-i18n="hero_title_1">Engineering</span> <br/>
+            <span class="gradient-text" data-i18n="hero_title_2">digital excellence</span>
+          </h1>
+          <p class="hero-subtitle" data-i18n="hero_subtitle">
+            I'm Nikos. Full-stack developer and AI specialist building complete, production-ready digital products — from pixel-perfect UIs to real-time systems.
+          </p>
+          <div class="hero-cta">
+            <a href="#work" class="btn-primary btn-large" data-i18n="hero_btn_work">Explore Work</a>
+            <a href="#contact" class="btn-secondary btn-large" data-i18n="hero_btn_contact">Let's Talk</a>
+          </div>
+        </div>
+        <div class="hero-bg">
+          <div class="glow glow-1"></div>
+          <div class="glow glow-2"></div>
+        </div>
+      </section>
+
+      <!-- About Section -->
+      <section class="about" id="about">
+        <div class="container">
+          <div class="about-grid">
+            <div class="about-text">
+              <h2><span data-i18n="about_title_1">End-to-End</span> <span class="gradient-text" data-i18n="about_title_2">Mastery</span></h2>
+              <p data-i18n="about_desc">
+                From intricate backend architectures in <strong>C++</strong> and <strong>Node.js</strong> to stunning, pixel-perfect <strong>HTML, CSS, and JS</strong> frontends, I build complete systems. My expertise extends into <strong>AI integration</strong>, crafting intelligent applications that feel alive.
+              </p>
+              <div class="stats">
+                <div class="stat-item">
+                  <h3 data-i18n="stat_1_title">Full-Stack</h3>
+                  <p data-i18n="stat_1_desc">Frontend to Backend</p>
+                </div>
+                <div class="stat-item">
+                  <h3 data-i18n="stat_2_title">AI-Native</h3>
+                  <p data-i18n="stat_2_desc">Intelligent Solutions</p>
+                </div>
+                <div class="stat-item">
+                  <h3 data-i18n="stat_3_title">Pro UI/UX</h3>
+                  <p data-i18n="stat_3_desc">Pixel-perfect design</p>
+                </div>
+              </div>
+            </div>
+            <div class="skills-showcase">
+              <div class="skill-tag">C++</div>
+              <div class="skill-tag">JavaScript</div>
+              <div class="skill-tag">TypeScript</div>
+              <div class="skill-tag">Node.js</div>
+              <div class="skill-tag">HTML5 / CSS3</div>
+              <div class="skill-tag">React / Vue</div>
+              <div class="skill-tag">AI / ML Integration</div>
+              <div class="skill-tag">UI / UX Design</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Work Section (Horizontal Scroll) -->
+      <section class="work" id="work">
+        <div class="container section-header">
+          <h2><span data-i18n="work_title">Selected</span> <span class="gradient-text" data-i18n="work_title_2">Works</span></h2>
+          <p data-i18n="work_subtitle">A showcase of my recent projects, demonstrating technical depth and visual elegance.</p>
+        </div>
+        
+        <div class="work-container">
+          <div class="work-grid">
+            <!-- Project 1: DetailPro -->
+            <a href="wwwdeto.html" class="work-card group">
+              <div class="card-image">
+                <img src="/wwwdeto.png" alt="DetailPro Project" />
+                <div class="card-overlay">
+                  <span class="view-btn" data-i18n="view_project">View Project</span>
+                </div>
+              </div>
+              <div class="card-content">
+                <h3>DetailPro</h3>
+                <p data-i18n="desc_wwwdeto">Full-Stack SaaS Platform</p>
+              </div>
+            </a>
+
+            <!-- Project 2: Aura -->
+            <a href="aura.html" class="work-card group">
+              <div class="card-image">
+                <img src="/jestem_aura.png" alt="Aura Project" />
+                <div class="card-overlay">
+                  <span class="view-btn" data-i18n="view_project">View Project</span>
+                </div>
+              </div>
+              <div class="card-content">
+                <h3>Aura</h3>
+                <p data-i18n="desc_aura">AI Personal OS & Mentor</p>
+              </div>
+            </a>
+
+            <!-- Project 3: Phonekom -->
+            <a href="phonekom.html" class="work-card group">
+              <div class="card-image">
+                <img src="/phonekom.png" alt="Phonekom Project" />
+                <div class="card-overlay">
+                  <span class="view-btn" data-i18n="view_project">View Project</span>
+                </div>
+              </div>
+              <div class="card-content">
+                <h3>Phonekom</h3>
+                <p data-i18n="desc_phonekom">Branding & Web Design</p>
+              </div>
+            </a>
+
+            <!-- Project 4: Goldbot -->
+            <a href="goldbot.html" class="work-card group">
+              <div class="card-image">
+                <img src="/goldbot.png" alt="GoldBot Project" />
+                <div class="card-overlay">
+                  <span class="view-btn" data-i18n="view_project">View Project</span>
+                </div>
+              </div>
+              <div class="card-content">
+                <h3>Goldbot</h3>
+                <p data-i18n="desc_goldbot">Automated Trading/Bot Server</p>
+              </div>
+            </a>
+
+            <!-- Project 5: MayaLav -->
+            <a href="ferreira.html" class="work-card group">
+              <div class="card-image">
+                <img src="/ferreira.png" alt="MayaLav Project" />
+                <div class="card-overlay">
+                  <span class="view-btn" data-i18n="view_project">View Project</span>
+                </div>
+              </div>
+              <div class="card-content">
+                <h3>MayaLav</h3>
+                <p data-i18n="desc_ferreira">Corporate Identity & UI</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Pricing Section -->
+      <section class="pricing" id="pricing">
+        <div class="container">
+          <div class="section-header center">
+            <h2><span data-i18n="pricing_title">Transparent</span> <span class="gradient-text" data-i18n="pricing_title_2">Pricing</span></h2>
+            <p data-i18n="pricing_subtitle">Fixed-scope packages or custom quote — no surprises.</p>
+          </div>
+          <p class="pricing-consult">Każdy projekt zaczyna się od <strong>darmowej 20-minutowej konsultacji</strong> — bez zobowiązań.</p>
+          <div class="pricing-grid">
+            <!-- Tier 1: Starter -->
+            <div class="price-card">
+              <h3 data-i18n="price_base">Starter</h3>
+              <div class="price" data-i18n="price_base_price">od 800 zł</div>
+              <p data-i18n="price_base_desc">Landing page or promo site for small businesses, freelancers, and local brands.</p>
+              <ul class="features">
+                <li data-i18n="feature_1">Up to 5 pages, fully responsive</li>
+                <li data-i18n="feature_2">Contact form + basic SEO</li>
+                <li data-i18n="feature_3">Delivery in 1–2 weeks</li>
+                <li data-i18n="feature_3b">Custom design, no templates</li>
+              </ul>
+              <a href="#contact" class="btn-secondary w-100" data-i18n="btn_get_started">Get Started</a>
+            </div>
+            <!-- Tier 2: Pro -->
+            <div class="price-card popular">
+              <div class="badge" data-i18n="price_popular">Most Popular</div>
+              <h3 data-i18n="price_pro">Pro</h3>
+              <div class="price" data-i18n="price_pro_price">od 2 500 zł</div>
+              <p data-i18n="price_pro_desc">Full-stack web app or business platform with backend, admin panel, and live data.</p>
+              <ul class="features">
+                <li data-i18n="feature_4">Frontend + backend (Node.js / PHP)</li>
+                <li data-i18n="feature_5">Admin panel + database (Supabase)</li>
+                <li data-i18n="feature_6">REST API or WebSocket integration</li>
+                <li data-i18n="feature_6b">Delivery in 3–6 weeks</li>
+              </ul>
+              <a href="#contact" class="btn-primary w-100" data-i18n="btn_get_started">Get Started</a>
+            </div>
+            <!-- Tier 3: Enterprise -->
+            <div class="price-card">
+              <h3 data-i18n="price_custom">Enterprise</h3>
+              <div class="price" data-i18n="price_custom_price">Wycena</div>
+              <p data-i18n="price_custom_desc">Custom systems — AI integration, algorithmic engines, trading bots, complex architectures.</p>
+              <ul class="features">
+                <li data-i18n="feature_7">AI / LLM feature integration</li>
+                <li data-i18n="feature_8">Algorithmic & real-time systems</li>
+                <li data-i18n="feature_9">C++ performance-critical modules</li>
+                <li data-i18n="feature_9b">Long-term support & scaling</li>
+              </ul>
+              <a href="#contact" class="btn-secondary w-100" data-i18n="btn_contact_us">Let's Talk</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Services Section -->
+      <section class="expertise" id="expertise">
+        <div class="container">
+          <div class="section-header center">
+            <h2><span data-i18n="expertise_title">Engineering</span> <span class="gradient-text" data-i18n="expertise_title_2">Capabilities</span></h2>
+            <p data-i18n="expertise_subtitle">From single-page landing to real-time trading engine — I cover the full spectrum.</p>
+          </div>
+          <div class="services-grid">
+            <div class="service-card">
+              <i data-lucide="code-2"></i>
+              <h3 data-i18n="service_1_title">Full-Stack Web Development</h3>
+              <p data-i18n="service_1_desc">End-to-end web products — React/Vite frontends, Node.js or PHP backends, Supabase databases, and REST APIs. Deployed and production-ready.</p>
+            </div>
+            <div class="service-card">
+              <i data-lucide="bot"></i>
+              <h3 data-i18n="service_2_title">AI & LLM Integration</h3>
+              <p data-i18n="service_2_desc">Embedding AI into real products — chat interfaces, natural language parsers, LLM-driven automation, and prompt-engineered workflows using OpenAI, Anthropic, and others.</p>
+            </div>
+            <div class="service-card">
+              <i data-lucide="activity"></i>
+              <h3 data-i18n="service_3_title">Real-Time & Trading Systems</h3>
+              <p data-i18n="service_3_desc">WebSocket servers, live data feeds, algorithmic trading engines (EMA, RSI, ATR). Built and deployed GoldBot — a 24/7 XAU/USD trading bot running on Heroku.</p>
+            </div>
+            <div class="service-card">
+              <i data-lucide="palette"></i>
+              <h3 data-i18n="service_4_title">Premium UI/UX Design</h3>
+              <p data-i18n="service_4_desc">Pixel-perfect interfaces built from scratch — no templates. Glassmorphism, GSAP animations, 3D model-viewer, responsive across all devices.</p>
+            </div>
+            <div class="service-card">
+              <i data-lucide="layout-dashboard"></i>
+              <h3 data-i18n="service_5_title">Business Platforms & CRM</h3>
+              <p data-i18n="service_5_desc">Admin panels, lead management dashboards, CRM tools, and client portals. Built for businesses that need internal tools that actually work — not just look good.</p>
+            </div>
+            <div class="service-card">
+              <i data-lucide="cpu"></i>
+              <h3 data-i18n="service_6_title">Systems Programming (C++)</h3>
+              <p data-i18n="service_6_desc">Performance-critical modules, algorithmic logic, and systems where JavaScript isn't fast enough. C++ for computation, Node.js for the API layer on top.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact Section -->
+      <section class="contact" id="contact">
+        <div class="container">
+          <div class="glass-panel">
+            <div class="contact-layout">
+              <div class="contact-info">
+                <h2><span data-i18n="contact_title">Let's build</span><br/><span class="gradient-text" data-i18n="contact_title_2">something great.</span></h2>
+                <p data-i18n="contact_subtitle">I'm currently accepting new projects. Describe your idea — I'll get back within 24h.</p>
+                <div class="contact-detail">
+                  <i data-lucide="mail"></i>
+                  <span>nikodemstanekk@gmail.com</span>
+                </div>
+                <div class="contact-detail">
+                  <i data-lucide="map-pin"></i>
+                  <span>Lublin, Poland</span>
+                </div>
+                <div class="contact-detail">
+                  <i data-lucide="clock"></i>
+                  <span data-i18n="contact_response">Response within 24h</span>
+                </div>
+              </div>
+              <form class="contact-form" id="contactForm" onsubmit="handleContact(event)">
+                <div class="form-row">
+                  <div class="form-field">
+                    <label for="cf-name" data-i18n="form_name">Name</label>
+                    <input type="text" id="cf-name" name="name" placeholder="Jan Kowalski" required />
+                  </div>
+                  <div class="form-field">
+                    <label for="cf-email" data-i18n="form_email">Email</label>
+                    <input type="email" id="cf-email" name="email" placeholder="jan@firma.pl" required />
+                  </div>
+                </div>
+                <div class="form-field">
+                  <label for="cf-type">Typ projektu</label>
+                  <select id="cf-type" name="cf-type">
+                    <option value="" disabled selected>Wybierz rodzaj projektu</option>
+                    <option value="local">Lokalny biznes</option>
+                    <option value="landing">Landing / wizytówka</option>
+                    <option value="firma">Firma / serwis</option>
+                    <option value="sklep">Sklep / portal</option>
+                    <option value="korporacja">Korporacja / platforma</option>
+                  </select>
+                </div>
+                <div class="form-field">
+                  <label for="cf-msg" data-i18n="form_message">Message</label>
+                  <textarea id="cf-msg" name="message" placeholder="Opisz projekt, cele i preferowany termin realizacji..." required></textarea>
+                </div>
+                <div class="form-submit">
+                  <button type="submit" class="btn-primary btn-large" data-i18n="btn_send">Send Message</button>
+                  <span class="form-note" data-i18n="form_note">Free 20-min consultation included.</span>
+                </div>
+                <div id="form-success" data-i18n="form_success">Message sent! I'll get back to you within 24h.</div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-content">
+        <div class="footer-logo">Nikos<span>.</span></div>
+        <div class="footer-links">
+          <a href="#">Github</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">Twitter</a>
+        </div>
+        <p class="copyright">© 2026 Nikos. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script type="module" src="/main.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+      lucide.createIcons();
+    </script>
+  </body>
+</html>

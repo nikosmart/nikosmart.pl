@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GoldBot | Case Study — Nikos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="cursor"></div>
+    <nav class="navbar">
+      <div class="nav-content">
+        <a href="index.html" class="logo">Nikos<span>.</span></a>
+        <div class="nav-links">
+          <a href="index.html#work" class="btn-secondary" data-i18n="back_to_projects">← Wróć do Projektów</a>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <section class="case-study-hero">
+        <h1>GoldBot <br/><span class="gradient-text">Case Study</span></h1>
+        <p>Algorytmiczny silnik tradingowy 24/7 dla XAU/USD (złoto). Live feed WebSocket z Finnhub, strategia EMA+RSI, dynamiczne zarządzanie ryzykiem oparte na ATR i terminal dashboard w czasie rzeczywistym. Wdrożony na Heroku.</p>
+        <div class="browser-mockup">
+          <div class="browser-chrome">
+            <div class="browser-dots"><span></span><span></span><span></span></div>
+            <div class="browser-address">goldbot.herokuapp.com</div>
+          </div>
+          <img src="/goldbot.png" alt="GoldBot — Trading Dashboard" />
+        </div>
+      </section>
+
+      <section class="container">
+        <div class="project-meta">
+          <div class="meta-item">
+            <h4 data-i18n="meta_role">Rola</h4>
+            <p>Backend Developer &amp; Algorithm Designer</p>
+          </div>
+          <div class="meta-item">
+            <h4 data-i18n="meta_tech">Technologie</h4>
+            <p>Node.js, Express, WebSocket, Finnhub API</p>
+          </div>
+          <div class="meta-item">
+            <h4 data-i18n="meta_result">Rezultat</h4>
+            <p>Silnik tradingowy 24/7 wdrożony na Heroku</p>
+          </div>
+        </div>
+
+        <div class="project-content">
+          <h2 data-i18n="case_challenge">Wyzwanie</h2>
+          <p>
+            Cel: w pełni autonomiczny system tradingowy monitorujący ceny XAU/USD (złoto) w czasie rzeczywistym, stosujący logikę sygnałów algorytmicznych, zarządzający otwartymi pozycjami i działający bez przerwy bez ręcznej interwencji — przeżywający restarty serwera, zerwania sieci i okresy niskiej aktywności rynkowej.
+          </p>
+          <p>
+            Ograniczenia: bez uzależnienia od płatnych dostawców danych, bez gotowych bibliotek tradingowych typu czarna skrzynka. Każdy element algorytmu — generowanie sygnałów, wielkość pozycji, zarządzanie ryzykiem — musiał być transparentny, czytelny i łatwy do modyfikacji.
+          </p>
+
+          <h2 style="margin-top: 4rem;" data-i18n="case_solution">Rozwiązanie</h2>
+          <p>
+            Silnik to serwer Node.js/Express łączący się z WebSocket API Finnhub po live dane tickowe XAU/USD. Na każdym przychodzącym tiku cenowym system aktualizuje historię cen i przelicza pełny zestaw wskaźników.
+          </p>
+          <p>
+            Strategia tradingowa używa crossovera EMA(5/12) jako głównego generatora sygnałów — gdy szybkie EMA przecina się powyżej/poniżej wolnego EMA, wyzwala sygnał kandydujący. Sygnał jest następnie potwierdzany przez RSI(21): zatwierdzane są tylko sygnały, gdzie RSI wspiera kierunek (nie wykupienie/wyprzedanie przeciwko transakcji). Filtruje to znaczną część fałszywych sygnałów na niestabilnych rynkach.
+          </p>
+          <p>
+            Zarządzanie ryzykiem jest dynamiczne: ATR (Average True Range za 14 okresów) skaluje poziomy stop-loss i take-profit na podstawie bieżącej zmienności rynkowej. Spokojny rynek = ciaśniejsze stopy. Wysoka zmienność = szersze stopy. Logika wielkości pozycji zapobiega nadmiernemu zaangażowaniu.
+          </p>
+          <p>
+            Cała historia transakcji, otwarte pozycje i wskaźniki wydajności są zapisywane do pliku JSON — system kontynuuje dokładnie od miejsca, gdzie skończył po każdym restarcie. Przeglądarkowy terminal dashboard (vanilla JS, monospace, dark theme) pokazuje na żywo cenę, aktualny sygnał, P&L i pełny log transakcji w czasie rzeczywistym przez WebSocket push.
+          </p>
+        </div>
+      </section>
+
+      <section class="container" style="padding-bottom: 10rem;">
+        <div class="browser-mockup">
+          <div class="browser-chrome">
+            <div class="browser-dots"><span></span><span></span><span></span></div>
+            <div class="browser-address">goldbot.herokuapp.com/dashboard</div>
+          </div>
+          <img src="/goldbot.png" alt="GoldBot — Log transakcji i metryki" />
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-content">
+        <div class="footer-logo">Nikos<span>.</span></div>
+        <div class="footer-links">
+          <a href="#">Github</a>
+          <a href="#">LinkedIn</a>
+        </div>
+        <p class="copyright">© 2026 Nikos. Wszelkie prawa zastrzeżone.</p>
+      </div>
+    </footer>
+
+    <script type="module" src="/main.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>lucide.createIcons();</script>
+  </body>
+</html>
